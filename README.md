@@ -1,18 +1,16 @@
+### Tatsuhiko Kato (加藤龍彦)
 
-[![](https://raw.githubusercontent.com/Fiction000/Fiction000/master/profile-summary-card-output/default/1-repos-per-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/Fiction000/Fiction000/master/profile-summary-card-output/default/2-most-commit-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/Fiction000/Fiction000/master/profile-summary-card-output/default/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-<!--
-**Fiction000/Fiction000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+In-house Digital Marketer & Technical SEO at **CData Software Japan**, working across 50,000+ page B2B SaaS sites, BigQuery analytics pipelines, and AI agent workflows (Claude Code, MCP, Hermes). Based in Japan.
 
-Here are some ideas to get you started:
+#### Building & Writing
+- **[Hermes Lectern](https://github.com/Fiction000/hermes-lectern)**: An Obsidian Vault plugin for Hermes Desktop (listed in the official Hermes Agent plugin catalog).
+- **[Kotori](https://www.kotori-aozora.app/)**: Free vertical-reading iOS app for Aozora Bunko (1,000+ downloads, 4.5+ App Store rating).
+- **[Poetry and the Poet](https://www.poetry-and-the-poet.blog/)**: Japanese publication on English poetry (25,000+ monthly search impressions).
+- **MCP & AI Automation**: Writing on enterprise MCP governance, AI-driven ad automation (~70% workload reduction), and publishing *MCP Watch* on X.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Links
+- Site: [katot.dev](https://www.katot.dev/)
+- X: [@hastur_kato](https://x.com/hastur_kato)
+- LinkedIn: [kato-tatsuhiko](https://www.linkedin.com/in/kato-tatsuhiko/)
+- Zenn: [kreutzer000](https://zenn.dev/kreutzer000)
+- note: [skylark_highline](https://note.com/skylark_highline)
